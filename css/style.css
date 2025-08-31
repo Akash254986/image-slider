@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+.slide img{
+    height: 55vh;
+    width: 100%;
+    padding: 10px 0px;
+}
+.caption {
+    color: #222831;
+    font-size: 25px;
+    font-weight: bold;
+    position: absolute;
+    width: 100%;
+    bottom: 15px;
+    text-align: center;
+    padding: 15px 0px;
+    background-color:  white;
+}
+.next {
+    right: 10px;
+}
+.prev {
+    left: 10px;
+}
+.slide {
+    display: none;
+}
+.arrow {
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 25px;
+    top: 45%;
+    padding: 8px 20px;
+    position: absolute;
+    color:  #222831;
+    background-color: white;
+}
+.slide-container {
+    position: relative;
+    width: 100%;
+}

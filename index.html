@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Slider</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <!-- CSS CUSTOM -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- GOGGLE FONTS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Space+Grotesk:400,700&display=swap" />
+
+</head>
+<body>
+    <div class="slide-container">
+
+        <div class="slide">
+            <img src="images\bhadri.jpeg" alt="">
+            <div class="caption">Img 1</div>
+        </div>
+        <div class="slide">
+            <img src="images\bheemla nayak.jpg" alt="">
+            <div class="caption"> Img 2</div>
+        </div>
+        <div class="slide">
+            <img src="images\hari hara veeramallu.webp" alt="">
+            <div class="caption">Img 3</div>
+        </div> 
+        <div class="slide">
+            <img src="images\kushi.jpeg" alt="">
+            <div class="caption"> Img 4</div>
+        </div>
+        <div class="slide">
+            <img src="images\pawan kalyan og.jpg" alt="">
+            <div class="caption"> Img 5</div>
+        </div>
+
+        <!-- arrows -->
+        <span onclick="controller(-1)" class="arrow prev">&#10094;</span>
+        <span onclick="controller(1)" class="arrow next">&#10095;</span>
+    </div>
+
+    <!-- JS CUSTOM-->
+    <script src="./js/script.js"></script>
+</body>
+</html>
